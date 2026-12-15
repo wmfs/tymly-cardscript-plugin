@@ -1,3 +1,26 @@
+## [1.59.0](https://github.com/wmfs/tymly-cardscript-plugin/compare/v1.58.0...v1.59.0) (2026-12-15)
+
+### New Feature(s) :rocket:
+
+* [sc-35335] App header: search in the top bar, record title in a blue band ([#926](https://github.com/wmfs/tymly-cardscript-plugin/issues/926)) ([6e68078](https://github.com/wmfs/tymly-cardscript-plugin/commit/6e6807897f0ce8c3af3be9c9b3e28852eab28ba4))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#914](https://github.com/wmfs/tymly-cardscript-plugin/issues/914)) ([ebf5f1f](https://github.com/wmfs/tymly-cardscript-plugin/commit/ebf5f1fda602af11a90d2e42139986dfc49a0ec5))
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#915](https://github.com/wmfs/tymly-cardscript-plugin/issues/915)) ([ae7ee4d](https://github.com/wmfs/tymly-cardscript-plugin/commit/ae7ee4d24b5eeaea077c746e6a9e8ab7050d5b55))
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#918](https://github.com/wmfs/tymly-cardscript-plugin/issues/918)) ([fa41b46](https://github.com/wmfs/tymly-cardscript-plugin/commit/fa41b46a26bdd6bf2d015a65faf965ad7e4628aa))
+* **deps-dev:** update dependency @wmfs/tymly-pg-plugin to v1.356.0 ([#916](https://github.com/wmfs/tymly-cardscript-plugin/issues/916)) ([4cd842a](https://github.com/wmfs/tymly-cardscript-plugin/commit/4cd842a23ffc7be68f4834bb0d1dfd08b9ac700f))
+* **deps-dev:** update dependency @wmfs/tymly-solr-plugin to v2.64.0 ([#921](https://github.com/wmfs/tymly-cardscript-plugin/issues/921)) ([659f9f3](https://github.com/wmfs/tymly-cardscript-plugin/commit/659f9f3856bece1b5bc91c5e698983a68016ceb7))
+* **deps-dev:** update dependency @wmfs/tymly-solr-plugin to v2.65.0 ([#924](https://github.com/wmfs/tymly-cardscript-plugin/issues/924)) ([818b113](https://github.com/wmfs/tymly-cardscript-plugin/commit/818b11347785e683601f5e6b2d58bd6f3b43603e))
+* **deps-dev:** update dependency cz-conventional-changelog to v6 ([#922](https://github.com/wmfs/tymly-cardscript-plugin/issues/922)) ([c77de01](https://github.com/wmfs/tymly-cardscript-plugin/commit/c77de01d1a9e3ce6a786797454042bf5b3abc300))
+* **deps-dev:** update dependency semantic-release to v26 ([#923](https://github.com/wmfs/tymly-cardscript-plugin/issues/923)) ([4274839](https://github.com/wmfs/tymly-cardscript-plugin/commit/42748396fb4d7654adad8c11850da2f5d71d942d))
+* **deps-dev:** update devdependencies (non-major) ([#925](https://github.com/wmfs/tymly-cardscript-plugin/issues/925)) ([b1b3d90](https://github.com/wmfs/tymly-cardscript-plugin/commit/b1b3d90c40819f3b7563694c6cec8a7a8098d9df))
+
+### CICD Configuration Changes :construction_worker:
+
+* add tymly-ci commit check [sc-34622] ([30da0f9](https://github.com/wmfs/tymly-cardscript-plugin/commit/30da0f9675863fe556dbca94ac13e796765a74e5))
+* use wmfs/tymly-ci@1 [sc-34622] ([#919](https://github.com/wmfs/tymly-cardscript-plugin/issues/919)) ([21df98d](https://github.com/wmfs/tymly-cardscript-plugin/commit/21df98da92b4aed5b8d9fffd45469f7916e7be73))
+
 ## [1.58.0](https://github.com/wmfs/tymly-cardscript-plugin/compare/v1.57.0...v1.58.0) (2026-11-09)
 
 ### Build system dependencies :hammer:
