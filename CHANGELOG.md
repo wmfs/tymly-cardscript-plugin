@@ -1,3 +1,13 @@
+## [1.60.0](https://github.com/wmfs/tymly-cardscript-plugin/compare/v1.59.0...v1.60.0) (2026-12-21)
+
+### New Feature(s) :rocket:
+
+* [sc-34765] Chip → Tag and TagGroup, and Icon size and altText ([#929](https://github.com/wmfs/tymly-cardscript-plugin/issues/929)) ([0599612](https://github.com/wmfs/tymly-cardscript-plugin/commit/0599612831631a9b53968bdc90e4307f1ca87bfb))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency @wmfs/tymly-rbac-plugin to v1.38.0 ([#927](https://github.com/wmfs/tymly-cardscript-plugin/issues/927)) ([3db0ee5](https://github.com/wmfs/tymly-cardscript-plugin/commit/3db0ee5fc6822dee1fdd3001202f9ea31b8fef41))
+
 ## [1.59.0](https://github.com/wmfs/tymly-cardscript-plugin/compare/v1.58.0...v1.59.0) (2026-12-15)
 
 ### New Feature(s) :rocket:
