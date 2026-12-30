@@ -1,3 +1,14 @@
+## [1.61.0](https://github.com/wmfs/tymly-cardscript-plugin/compare/v1.60.0...v1.61.0) (2026-12-30)
+
+### New Feature(s) :rocket:
+
+* [sc-34883] Input.Text style (tel, email), autocomplete and character count; merge Input.Email, TelephoneNumber and Name ([#930](https://github.com/wmfs/tymly-cardscript-plugin/issues/930)) ([b26d461](https://github.com/wmfs/tymly-cardscript-plugin/commit/b26d4619379c09d6cf38076eef71433a8dac4679))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#928](https://github.com/wmfs/tymly-cardscript-plugin/issues/928)) ([b1ee226](https://github.com/wmfs/tymly-cardscript-plugin/commit/b1ee226d3ca0496de1a75b517b7a51ce82500e94))
+* **deps-dev:** update dependency semantic-release to v26.0.3 ([#931](https://github.com/wmfs/tymly-cardscript-plugin/issues/931)) ([ea0eec3](https://github.com/wmfs/tymly-cardscript-plugin/commit/ea0eec3e8efcc216a945eede91de1b3748cc8fef))
+
 ## [1.60.0](https://github.com/wmfs/tymly-cardscript-plugin/compare/v1.59.0...v1.60.0) (2026-12-21)
 
 ### New Feature(s) :rocket:
